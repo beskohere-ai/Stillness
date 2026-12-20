@@ -1,0 +1,6 @@
+{
+  "name": "Stillness — Offline Focus & Wellbeing",
+  "description": "A minimalist, completely offline productivity, focus timer, digital wellbeing, and distraction-reduction application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
