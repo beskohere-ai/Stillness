@@ -98,11 +98,20 @@ export const SettingsView: React.FC = () => {
           </div>
 
           <div className="mt-6 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-4 sm:p-5">
-            <p className="text-xs font-semibold text-[var(--tone-streak)]">
-              Developer Source Code (.zip) — Not a prebuilt .apk
+            <p className="text-xs font-semibold text-[var(--tone-shield)]">
+              Build an Installable Android APK via GitHub Actions
             </p>
             <p className="mt-1.5 text-xs leading-relaxed text-[var(--text-secondary)]">
-              This web container does not have an Android Gradle/SDK compiler, so it cannot generate a finished <span className="font-mono-tabular">.apk</span> file directly. Downloading the file below gives you Kotlin + Jetpack Compose source code (<span className="font-mono-tabular">Stillness-Android-Kotlin-Compose.zip</span>): extracting it on a phone will not install an app. To compile <span className="font-mono-tabular">app-debug.apk</span>, open the extracted folder in Android Studio on a computer or upload it to GitHub to run the included <span className="font-mono-tabular">build-apk.yml</span> workflow.
+              This repository includes <span className="font-mono-tabular">.github/workflows/build-apk.yml</span> and <span className="font-mono-tabular">capacitor.config.json</span>. After syncing your changes to GitHub, open your repository&apos;s <strong>Actions</strong> tab, run <strong>Build Stillness Android APK</strong>, and download the <span className="font-mono-tabular">stillness-android-apk</span> artifact containing <span className="font-mono-tabular">app-debug.apk</span>. Unzip it once on your phone and tap the <span className="font-mono-tabular">.apk</span> file to install the full offline Stillness app. (Note: OS-level blocking of other apps still requires the native Kotlin permissions below.)
+            </p>
+          </div>
+
+          <div className="mt-4 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-4 sm:p-5">
+            <p className="text-xs font-semibold text-[var(--tone-streak)]">
+              Native Kotlin Source Code (.zip) — Not a prebuilt .apk
+            </p>
+            <p className="mt-1.5 text-xs leading-relaxed text-[var(--text-secondary)]">
+              This optional download contains the standalone Kotlin + Jetpack Compose starter template (<span className="font-mono-tabular">Stillness-Android-Kotlin-Compose.zip</span>) with Android <span className="font-mono-tabular">AccessibilityService</span> and <span className="font-mono-tabular">UsageStatsManager</span> boilerplate for developers compiling native OS-level app blocking in Android Studio.
             </p>
             <button
               type="button"
